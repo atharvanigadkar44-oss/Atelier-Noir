@@ -1,0 +1,40 @@
+:root {
+  /* Core Palette — ATELIER NOIR */
+  --color-ivory: #EAE3D9;
+  --color-ivory-soft: #F3EFE8;
+  --color-champagne: #D2C4B2;
+  --color-taupe: #A99680;
+  --color-mushroom: #6D6256;
+  --color-charcoal: #37332E;
+  --color-obsidian: #211F1C;
+  --color-bronze: #8E6E4E;
+
+  /* Semantic Tokens */
+  --bg-primary: var(--color-ivory);
+  --bg-secondary: var(--color-ivory-soft);
+  --bg-dark: var(--color-obsidian);
+  --bg-charcoal: var(--color-charcoal);
+  --text-primary: var(--color-charcoal);
+  --text-muted: var(--color-mushroom);
+  --text-light: var(--color-ivory);
+  --text-champagne: var(--color-champagne);
+  --border-hairline: rgba(55, 51, 46, 0.14);
+  --border-hairline-dark: rgba(234, 227, 217, 0.16);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(2.75rem, 6.2vw, 6rem);
+  --text-section: clamp(2.125rem, 4.4vw, 4.25rem);
+  --text-subsection: clamp(1.5rem, 2.6vw, 2.35rem);
+  --text-lead: clamp(1.0625rem, 1.35vw, 1.3125rem);
+  --text-body: 0.9375rem;
+  --text-label: 0.75rem;
+
+  /* Motion Language */
+  --ease-atelier: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-reveal: 1.05s;
+  --duration-micro: 0.2s;
+}

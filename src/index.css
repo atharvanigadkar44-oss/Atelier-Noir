@@ -1,0 +1,134 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/reactbits-overrides.css";
+
+@theme {
+  --color-ivory: #EAE3D9;
+  --color-ivory-soft: #F3EFE8;
+  --color-champagne: #D2C4B2;
+  --color-taupe: #A99680;
+  --color-mushroom: #6D6256;
+  --color-charcoal: #37332E;
+  --color-obsidian: #211F1C;
+  --color-bronze: #8E6E4E;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    overflow-x: clip;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: var(--color-charcoal);
+    color: var(--color-ivory);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-bronze);
+    outline-offset: 3px;
+  }
+}
+
+.atelier-container {
+  width: 100%;
+  max-width: 1380px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.atelier-hairline {
+  height: 1px;
+  width: 100%;
+  background-color: var(--border-hairline);
+}
+
+.atelier-hairline-dark {
+  height: 1px;
+  width: 100%;
+  background-color: var(--border-hairline-dark);
+}
+
+.atelier-label {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.atelier-shadow-pattern {
+  background-image: linear-gradient(
+    115deg,
+    rgba(55, 51, 46, 0.03) 0%,
+    transparent 38%,
+    rgba(169, 150, 128, 0.05) 64%,
+    transparent 100%
+  );
+}
+
+@keyframes atelierHeroScale {
+  0% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes scrollLineDrop {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top;
+    opacity: 0;
+  }
+  45% {
+    transform: scaleY(1);
+    transform-origin: top;
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(0);
+    transform-origin: bottom;
+    opacity: 0;
+  }
+}
+
+.hero-slow-zoom {
+  animation: atelierHeroScale 14s var(--ease-atelier) forwards;
+}
+
+.scroll-indicator-line {
+  animation: scrollLineDrop 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-slow-zoom,
+  .scroll-indicator-line {
+    animation: none !important;
+    transform: none !important;
+  }
+}

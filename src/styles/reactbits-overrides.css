@@ -1,0 +1,286 @@
+/* Brand Overrides for React Bits Components — Never edit vendor CSS directly */
+
+/* 1. VariableProximity — Switch from Roboto Flex to variable brand sans (Manrope) */
+.variable-proximity {
+  font-family: var(--font-sans) !important;
+  letter-spacing: -0.015em;
+}
+
+/* 2. ScrollReveal & ScrollFloat — Editorial serif scale & crisp weight */
+.scroll-reveal,
+.scroll-float {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.06;
+}
+
+.scroll-reveal-text,
+.scroll-float-text {
+  font-family: inherit;
+  font-weight: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* 3. TrueFocus — Editorial Cormorant light instead of 3rem 900 default */
+.focus-container {
+  gap: clamp(0.65rem, 1.8vw, 1.5rem);
+  justify-content: flex-start;
+}
+
+.focus-word {
+  font-family: var(--font-display);
+  font-weight: 300 !important;
+  font-size: clamp(1.75rem, 3.6vw, 3.25rem) !important;
+  letter-spacing: 0.04em;
+  color: var(--color-ivory);
+}
+
+/* 4. StaggeredMenu — Luxury ivory panel, Cormorant links, zero purple */
+.staggered-menu-wrapper {
+  z-index: 60 !important;
+  overflow: hidden !important;
+}
+
+.staggered-menu-header {
+  padding: 0.9rem 1.25rem !important;
+  background: linear-gradient(180deg, rgba(234, 227, 217, 0.96) 0%, rgba(234, 227, 217, 0.72) 72%, rgba(234, 227, 217, 0) 100%) !important;
+}
+
+.staggered-menu-wrapper[data-open] .staggered-menu-header {
+  background: transparent !important;
+}
+
+.staggered-menu-wrapper[data-open] .sm-logo-img {
+  filter: none !important;
+}
+
+.staggered-menu-panel {
+  background: var(--color-ivory) !important;
+  color: var(--color-charcoal) !important;
+  border-left: 1px solid var(--border-hairline);
+  padding: 5.5rem 1.75rem 2.5rem !important;
+}
+
+.sm-panel-item {
+  font-family: var(--font-display) !important;
+  font-weight: 300 !important;
+  font-size: clamp(2.15rem, 7vw, 3.25rem) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.02em !important;
+  text-transform: none !important;
+  color: var(--color-charcoal) !important;
+  padding-right: 2.25rem !important;
+}
+
+.sm-panel-list[data-numbering] .sm-panel-item::after {
+  font-family: var(--font-sans) !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.16em !important;
+  top: 0.45rem !important;
+  right: 0 !important;
+  color: var(--color-taupe) !important;
+}
+
+.sm-socials-title {
+  font-family: var(--font-sans) !important;
+  font-size: 0.75rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-mushroom) !important;
+}
+
+.sm-socials-link {
+  font-family: var(--font-sans) !important;
+  font-size: 0.875rem !important;
+  color: var(--color-charcoal) !important;
+}
+
+.sm-toggle {
+  font-family: var(--font-sans) !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 0.5rem;
+}
+
+/* 5. PillNav — Editorial single-line typography & unobstructed wordmark on warm ivory */
+.pill-nav {
+  font-family: var(--font-sans);
+}
+
+.pill-nav__item,
+.pill-nav__face,
+.pill-nav__face-alt,
+.pill-nav__ink-item {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pill-nav__logo {
+  width: auto !important;
+  min-width: max-content !important;
+  flex: 0 0 auto !important;
+  padding: 0 18px !important;
+  border-radius: 2px !important;
+  background: rgba(234, 227, 217, 0.94) !important;
+}
+
+.pill-nav__logo-link {
+  position: relative !important;
+  inset: auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  height: 100%;
+  white-space: nowrap;
+}
+
+.pill-nav__mark {
+  width: auto !important;
+  height: auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+.pill-nav__bar {
+  border-radius: 2px !important;
+  background: rgba(234, 227, 217, 0.94) !important;
+}
+
+.pill-nav__glide {
+  border-radius: 2px !important;
+}
+
+/* 6. Masonry — Architectural editorial framing & VIEW PROJECT CTA */
+.masonry__media,
+.masonry__card {
+  border-radius: var(--masonry-radius, 2px) !important;
+}
+
+.masonry__caption {
+  background: linear-gradient(180deg, rgba(33, 31, 28, 0) 0%, rgba(33, 31, 28, 0.45) 45%, rgba(33, 31, 28, 0.88) 100%) !important;
+  padding: 3.5rem 1.25rem 1.15rem !important;
+  gap: 0.25rem !important;
+}
+
+.masonry__title {
+  font-family: var(--font-display) !important;
+  font-size: 1.375rem !important;
+  font-weight: 400 !important;
+  letter-spacing: -0.01em !important;
+  color: var(--color-ivory) !important;
+}
+
+.masonry__text {
+  font-family: var(--font-sans) !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase;
+  color: var(--color-champagne) !important;
+  opacity: 0.92 !important;
+}
+
+.masonry__cta {
+  margin-top: 0.45rem;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: var(--color-ivory);
+  opacity: 0.9;
+}
+
+/* 7. TiltedCard — Restrained champagne/charcoal palette & crisp corners */
+.tilted-card__caption {
+  background: var(--color-obsidian) !important;
+  color: var(--color-ivory) !important;
+  border: 1px solid rgba(210, 196, 178, 0.3);
+  border-radius: 2px !important;
+  font-family: var(--font-sans) !important;
+  font-size: 0.7rem !important;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* 8. AnimatedList — Hairline architectural process steps */
+.animated-list {
+  font-family: var(--font-sans) !important;
+}
+
+.animated-list .al-item,
+.animated-list .animated-list__item {
+  border-radius: 2px !important;
+}
+
+/* 9. TargetCursor — Ivory reticle & clean mono label */
+.target-cursor {
+  z-index: 95 !important;
+}
+
+.target-cursor__label {
+  font-family: var(--font-sans) !important;
+  font-size: 0.6875rem !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase;
+  background: var(--color-obsidian) !important;
+  color: var(--color-ivory) !important;
+  border: 1px solid rgba(210, 196, 178, 0.35);
+  border-radius: 2px !important;
+  padding: 4px 10px !important;
+}
+
+/* 10. GlassSurface — Frosted deep Obsidian floating inquiry capsule with high-contrast Ivory copy */
+.atelier-glass-cta,
+.atelier-glass-cta.glass-surface--fallback,
+.atelier-glass-cta .glass-surface__frame {
+  background: rgba(33, 31, 28, 0.92) !important;
+  border: 1px solid rgba(210, 196, 178, 0.45) !important;
+  box-shadow: 0 18px 36px -14px rgba(33, 31, 28, 0.45) !important;
+}
+
+.atelier-glass-cta .glass-surface__sheen,
+.atelier-glass-cta .glass-surface__glow {
+  opacity: 0.14 !important;
+}
+
+.atelier-glass-cta .glass-surface__content {
+  padding: 0 !important;
+}
+
+/* 11. ScrollExpand — Serif title framing */
+.scroll-expand__title {
+  font-family: var(--font-display) !important;
+  font-weight: 300 !important;
+  letter-spacing: -0.02em !important;
+  color: var(--color-ivory) !important;
+  text-shadow: 0 2px 28px rgba(33, 31, 28, 0.55);
+}
+
+.scroll-expand__hint {
+  font-family: var(--font-sans) !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase;
+  font-size: 0.6875rem !important;
+  color: var(--color-champagne) !important;
+}
+
+/* 12. Reduced Motion Safety — Never leave reveal wrappers invisible */
+@media (prefers-reduced-motion: reduce) {
+  .fade-content,
+  .animated-content,
+  .scroll-reveal,
+  .scroll-float {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    filter: none !important;
+  }
+}
